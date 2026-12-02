@@ -50,6 +50,9 @@ title: Lecture Notes
  2026-11-16  |  gradient is orthogonal to level curves, tangent planes, Taylor approximation (14.6)
  2026-11-18  |  linearization, quadratic approximation (14.6)
  2026-11-20  |  unconstrained optimization (14.7)
+ 2026-11-23  |  constrained optimization (14.7)
+ 2026-11-30  |  method of Lagrange multipliers (14.8)
+ 2026-12-02  |  method of Lagrange multipliers (14.8)
  
 # Other links
 
