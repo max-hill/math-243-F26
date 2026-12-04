@@ -12,7 +12,7 @@ permalink: /exam-information/
 
 ## final exam
 
-- Monday, December 14 at 9:45-11:45pm (Location: our classroom, WEB 103)
+- Monday, December 14 at 9:45-11:45am (Location: our classroom, WEB 103)
 
 [practice-final-1](exams/final-exam/practice-exams/practice-final-1/practice-final-1.pdf)
 
