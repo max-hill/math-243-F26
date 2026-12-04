@@ -6784,85 +6784,43 @@ Next we give an example of applying the second derivative test.
   \end{equation*}
 \end{example}
 
-
-% \begin{example}
-%   Find the points on the sphere $x^{2}+y^{2}+z^{2}=1$ that are closest to and
-%   furthest from the point $(3,1,-1)$.
-
-%   \Fl{Solution:} We want to maximize
-%   \begin{equation*}
-%     f(x,y,z) = (x-3)^{2}+(y-1)^{2}+(z+1)^{2}
-%   \end{equation*}
-%   subject to the constraint
-%   \begin{equation*}
-%     g(x,y,z):= x^{2}+y^{2}+z^{2}-1 =0.
-%   \end{equation*}
-
-%   The Lagrangian is
-%   \begin{equation*}
-%     L = (x-3)^{2}+(y-1)^{2}+(z+1)^{2} + \lambda \left( x^{2}+y^{2}+z^{2}-1  \right) 
-%   \end{equation*}
-%   This has gradient
-%   \begin{equation*}
-%     \nabla L =
-%     \begin{bmatrix}
-%       2(x-3) + 2\lambda x\\
-%       2(y-1) + 2\lambda y\\
-%       2(z+1) + 2\lambda z\\
-%       x^{2}+y^{2}+z^{2}-1
-%     \end{bmatrix}.
-%   \end{equation*}
-%   Setting this equal to zero gives the system of equations
-%   \begin{align*}
-%     2(x-3) + 2\lambda x&=0\\
-%     2(y-1) + 2\lambda y&=0\\
-%     2(z+1) + 2\lambda z&=0\\
-%     x^{2}+y^{2}+z^{2}-1&=0.
-%   \end{align*}
-%   Rearranging the first three equations gives
-%   \begin{equation*}
-%     x = \frac{3}{1-\lambda}, \qquad y = \frac{1}{1-\lambda}, \qquad z = - \frac{1}{1-\lambda}
-%   \end{equation*}
-%   (note that $1-\lambda\neq 0$ since $\lambda=1$ is imopssible by the first
-%   equation). Plugging these into the third equation gives
-%   \begin{equation*}
-%     \frac{3^{2}}{(1-\lambda)^{2}}+ \frac{1^{2}}{(1-\lambda)^{2}}+ \frac{(-1)^{2}}{(1-\lambda)^{2}}=4.
-%   \end{equation*}
-%   which gives
-%   \begin{equation*}
-%     (1-\lambda)^{2} = \frac{11}{4}
-%   \end{equation*}
-%   so
-%   \begin{equation*}
-%     \lambda = 1 \pm \frac{\sqrt{11}}{2}
-%   \end{equation*}
-%   Plugging this into the above formulas for $x,y,z$ gives the points $(x,y,z)$:
-%   \begin{equation*}
-%     \left( \frac{6}{\sqrt{11}}, \frac{2}{\sqrt{11}}, -\frac{2}{\sqrt{11}} \right) \quad \text{and} \quad
-%     \left( -\frac{6}{\sqrt{11}}, -\frac{2}{\sqrt{11}}, \frac{2}{\sqrt{11}} \right)
-%   \end{equation*}
-%   The first is the closest point, the second is the furthest.
-% \end{example}
-
-\begin{example}
-  Maximize $f(x,y)=xy$ on the ellipse $x^{2}+2y^{2}=1$.
-\end{example}
-
 \begin{example}
   Find the points on the curve $xy^{2}=54$ nearest to the origin. Hint:
   minimize the function $f(x,y) = x^{2}+y^{2}$.
 \end{example}
 
+
 \begin{example}
   Find the points on the curve $xy^{2}=2$ nearest to the origin.
 \end{example}
 
-\end{document}
 
 
 \begin{example}
-  Find the maximum value of $xy$, subject to the constraint $x+y-16=0$.
+  Maximize $f(x,y)=xy$ on the ellipse $x^{2}+2y^{2}=1$.
 \end{example}
+
+\newpage
+\section{2026-12-04 | Week 15 | Lecture 40}
+\begin{center}
+  \begin{tcolorbox}[width=0.9\textwidth, colback=white, colframe=black]
+    \textit{\textbf{Topic of this lecture:} Lagrange multipliers}
+
+    \textit{\textbf{Reading assignment:} 14.8}
+  \end{tcolorbox}
+\end{center}
+
+\begin{example}
+  Let $f(x,y) = \frac{1}{2}(x^{2}+y^{2})$. Minimize $f(x,y)$ subject to the
+  constraint
+  \begin{equation*}
+    g(x,y) := 2x-y-5=0.
+  \end{equation*}
+  Physcially, we might thing of $f$ as representing the temperature at any
+  given point on the plane. Here, we want to find the coldest point on the
+  line $y = 2x-5$.
+\end{example}
+
 
 
 \begin{example}
@@ -6874,47 +6832,133 @@ Next we give an example of applying the second derivative test.
   origin. What is the highest and lowest temperatures encountered by the ant?
 \end{example}
 
+
+Here's another example I didn't get to in class:
 \begin{example}
-  Find the point on the plane $x+2y+3z=13$ closest to the point $(1,1,1)$.
+  Find the points on the sphere $x^{2}+y^{2}+z^{2}=1$ that are closest to and
+  furthest from the point $(3,1,-1)$.
+
+  \Fl{Solution:} We want to maximize
+  \begin{equation*}
+    f(x,y,z) = (x-3)^{2}+(y-1)^{2}+(z+1)^{2}
+  \end{equation*}
+  subject to the constraint
+  \begin{equation*}
+    g(x,y,z):= x^{2}+y^{2}+z^{2}-1 =0.
+  \end{equation*}
+
+  The Lagrangian is
+  \begin{equation*}
+    L = (x-3)^{2}+(y-1)^{2}+(z+1)^{2} + \lambda \left( x^{2}+y^{2}+z^{2}-1  \right) 
+  \end{equation*}
+  This has gradient
+  \begin{equation*}
+    \nabla L =
+    \begin{bmatrix}
+      2(x-3) + 2\lambda x\\
+      2(y-1) + 2\lambda y\\
+      2(z+1) + 2\lambda z\\
+      x^{2}+y^{2}+z^{2}-1
+    \end{bmatrix}.
+  \end{equation*}
+  Setting this equal to zero gives the system of equations
+  \begin{align*}
+    2(x-3) + 2\lambda x&=0\\
+    2(y-1) + 2\lambda y&=0\\
+    2(z+1) + 2\lambda z&=0\\
+    x^{2}+y^{2}+z^{2}-1&=0.
+  \end{align*}
+  Rearranging the first three equations gives
+  \begin{equation*}
+    x = \frac{3}{1-\lambda}, \qquad y = \frac{1}{1-\lambda}, \qquad z = - \frac{1}{1-\lambda}
+  \end{equation*}
+  (note that $1-\lambda\neq 0$ since $\lambda=1$ is imopssible by the first
+  equation). Plugging these into the third equation gives
+  \begin{equation*}
+    \frac{3^{2}}{(1-\lambda)^{2}}+ \frac{1^{2}}{(1-\lambda)^{2}}+ \frac{(-1)^{2}}{(1-\lambda)^{2}}=4.
+  \end{equation*}
+  which gives
+  \begin{equation*}
+    (1-\lambda)^{2} = \frac{11}{4}
+  \end{equation*}
+  so
+  \begin{equation*}
+    \lambda = 1 \pm \frac{\sqrt{11}}{2}
+  \end{equation*}
+  Plugging this into the above formulas for $x,y,z$ gives the points $(x,y,z)$:
+  \begin{equation*}
+    \left( \frac{6}{\sqrt{11}}, \frac{2}{\sqrt{11}}, -\frac{2}{\sqrt{11}} \right) \quad \text{and} \quad
+    \left( -\frac{6}{\sqrt{11}}, -\frac{2}{\sqrt{11}}, \frac{2}{\sqrt{11}} \right)
+  \end{equation*}
+  The first is the closest point, the second is the furthest.
 \end{example}
+
+
 \end{document}
 
 \newpage
-\begin{example}
-  Let $f(x,y) = x^{2}+y^{2}$. Find the global maximum and minimum of $f$ on
-  the region between the line $y=-2$ and the parabola $ y=2-x^{2}$.
-\end{example}
 
 \begin{example}
-  Find the global max and min of the function
+  Let $f(x,y) = \frac{1}{2}(x^{2}+y^{2})$. Minimize $f(x,y)$ subject to the constraint
   \begin{equation*}
-    f(x,y) =x^{2}-2xy+2y
+    g(x,y) := 2x-y-5=0.
   \end{equation*}
-  on
+  Physcially, we might thing of $f$ as representing the temperature at any
+  given point on the plane. Here, we want to find the coldest point on the
+  line $y = 2x-5$.
+
+  \textbf{[picture]}
+
+  \textbf{Main idea:} The level curves of $f$ are circles, as they have
+  equations
   \begin{equation*}
-    D = \left\{(x,y)\in \R^{2}: 0 \leq x \leq 3, 0 \leq y \leq 2\right\}
+    x^{2}+y^{2}=2C.
   \end{equation*}
+  They are centered at the origin.
+
+
+  \textbf{[second picture - graph some concenctric circles]}
+  
+
+  The \textbf{point of tangency} of the level curves and the line. It is the coldest point on the line. Every other point on the
+  line intersects a level curve of greater radius, and there is hotter than
+  the pink point.
+
+
+  Another way to put it: if we draw level curves starting with $C=0$ and then
+  drawing curves of consecutively larger radii, the point of tangency is the
+  first time they intersect. It is therefore the minimum
+
+
+  The algebraic approach is to set up
+
+  \begin{equation*}
+    \mathcal{L} = f+\lambda g
+  \end{equation*}
+  and set
+  \begin{equation*}
+    \nabla \mathcal{L} = 0
+  \end{equation*}
+  This gives
+  \begin{equation*}
+    \nabla f = -\lambda \nabla g 
+  \end{equation*}
+
+  \textbf{[third picture]}
+  
+  So the two gradients are colinear. 
 \end{example}
 
-\begin{example}%[lagrange - rufus]
-  The function $h(x,y) = x-2y$ represents the height in meters above sea level
-  of some small area of land. Find the highest and lowest points on the
-  ellipse $x^{2}+2y^{2}=4$. Sketch the ellipse and identify the points on your
-  plot. 
-\end{example}
 
 
 
 
 
-\begin{example}
-  Find the local maximum and minimum values and saddle points of
-  \begin{equation*}
-    f(x,y) = x^{4}+y^{4}-4xy+1
-  \end{equation*}
-  \fl{Solution:} Critical points are $(0,0)$ (saddle point), $(-1,-1)$
-  (local minimum), and $(1,1)$ (local minimum).
-\end{example}
+\end{document}
+
+
+
+
 
 
 

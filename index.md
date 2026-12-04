@@ -53,6 +53,7 @@ title: Lecture Notes
  2026-11-23  |  constrained optimization (14.7)
  2026-11-30  |  method of Lagrange multipliers (14.8)
  2026-12-02  |  method of Lagrange multipliers (14.8)
+ 2026-12-04  |  method of Lagrange multipliers (14.8)
  
 # Other links
 
