@@ -20,4 +20,4 @@ permalink: /homework/
 2026-11-20 | [homework-11](hw/homework-11/homework-11.pdf) | 
 2026-12-01 | [homework-12](hw/homework-12/homework-12.pdf) | 
 2026-12-02 | [homework-13](hw/homework-13/homework-13.pdf) | in-class worksheet on 2026-11-25, only need to turn in problems 1-4
-2026-12-10 | [homework-14](hw/homework-13/homework-14.pdf) | 
+2026-12-10 | [homework-14](hw/homework-14/homework-14.pdf) | 
